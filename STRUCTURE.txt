@@ -1,41 +1,23 @@
-ishan.dev/
-│
-├── index.html
-│
-├── assets/
-│   ├── images/
-│   ├── icons/
-│   ├── fonts/
-│   └── videos/
-│
-├── css/
-│   ├── variables.css
-│   ├── reset.css
-│   ├── typography.css
-│   ├── layout.css
-│   ├── components.css
-│   ├── animations.css
-│   ├── themes.css
-│   └── responsive.css
-│
-├── js/
-│   └── main.js
-│
-├── modules/
-│   ├── cursor.js
-│   ├── navbar.js
-│   ├── particles.js
-│   ├── theme.js
-│   ├── typewriter.js
-│   ├── observer.js
-│   ├── transitions.js
-│   ├── terminal.js
-│   └── utilities.js
-│
-├── projects/
-│
-├── data/
-│
-├── robots.txt
-├── sitemap.xml
-└── manifest.json
+Website-Portfolio/
+|
+|-- index.html
+|-- favicon.ico
+|-- README.md
+|-- STRUCTURE.txt
+|
+|-- assets/
+|   |-- icons/        (email, github, linkedin, resume)
+|   |-- Ishaan_Resume.pdf
+|   `-- Thesis_Anti-HCC_Drug_Repositioning.pdf
+|
+|-- css/
+|   |-- variables.css
+|   |-- reset.css
+|   |-- layout.css
+|   |-- components.css
+|   |-- animations.css
+|   |-- themes.css
+|   `-- responsive.css
+|
+`-- js/
+    `-- app.js
