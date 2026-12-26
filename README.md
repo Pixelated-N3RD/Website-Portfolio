@@ -1,12 +1,12 @@
 # ISHAN.DEV
 
-Source code for my personal developer portfolio, [ishan.dev](https://ishan.dev). Built with vanilla HTML, CSS, and JavaScript in a modular structure — no frameworks, no build step required.
+Source code for my personal portfolio. Built with vanilla HTML, CSS, and JavaScript — no frameworks, no build step. Open index.html and it runs.
 
 ## Features
 
 - Custom animated cursor
 - Animated preloader / loader screen
-- Typewriter effect for the hero section
+- Rotating role line in the hero section
 - Nav glow interaction
 - Theme switching (light/dark)
 - Fully responsive layout
@@ -15,12 +15,12 @@ Source code for my personal developer portfolio, [ishan.dev](https://ishan.dev).
 
 - HTML5
 - CSS3 (organized into variables, reset, layout, components, animations, and responsive files)
-- Vanilla JavaScript (ES modules)
+- Vanilla JavaScript (one plain script)
 
 ## Project Structure
 
 ```
-ishan.dev.loader/
+Website-Portfolio/
 ├── index.html
 ├── css/
 │   ├── variables.css
@@ -31,14 +31,11 @@ ishan.dev.loader/
 │   ├── themes.css
 │   └── responsive.css
 ├── js/
-│   ├── main.js
-│   └── modules/
-│       ├── cursor.js
-│       ├── loader.js
-│       ├── navGlow.js
-│       ├── theme.js
-│       └── typewriter.js
+│   └── app.js
 └── assets/
+    ├── icons/
+    ├── Ishaan_Resume.pdf
+    └── Thesis_Anti-HCC_Drug_Repositioning.pdf
 ```
 
 ## Live Demo
